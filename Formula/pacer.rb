@@ -1,45 +1,45 @@
 class Pacer < Formula
   desc "Subscription budget routing for AI coding agents"
   homepage "https://github.com/lamtuanvu/pacer"
-  version "0.21.5"
+  version "0.22.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lamtuanvu/pacer/releases/download/v0.21.5/pacer-darwin-arm64"
-      sha256 "c544cb0bee3c5e779ed18566ef630ef6462d3af506ebb8e92274dbda649707ca"
+      url "https://github.com/lamtuanvu/pacer/releases/download/v0.22.0/pacer-darwin-arm64"
+      sha256 "ae9017cadd0248482d6676a3f8450f402ea9cf7bb085a0c4907839180d5252af"
       resource "pacer-core" do
-        url "https://github.com/lamtuanvu/pacer/releases/download/v0.21.5/pacer-core-darwin-arm64"
-        sha256 "acd18fb194604fb6f1efb9bd6080cb0787b1f988ca23536ef7987c0de825340e"
+        url "https://github.com/lamtuanvu/pacer/releases/download/v0.22.0/pacer-core-darwin-arm64"
+        sha256 "8ff4b9cd2265de4b93c9e92d8c87d6fca9324013beb1250a49d2dc2975f76f67"
       end
     end
 
     on_intel do
-      url "https://github.com/lamtuanvu/pacer/releases/download/v0.21.5/pacer-darwin-x64"
-      sha256 "c83bfdcc48f917ae00181842917d01ee6f849d080d51051ac3f6e982751d9a31"
+      url "https://github.com/lamtuanvu/pacer/releases/download/v0.22.0/pacer-darwin-x64"
+      sha256 "335150e10019be66aeca99ba2d3b174db9b062b44fc49434d82f3eccdc3ca4fe"
       resource "pacer-core" do
-        url "https://github.com/lamtuanvu/pacer/releases/download/v0.21.5/pacer-core-darwin-x64"
-        sha256 "153e6016e98099520946a918395b64831d1ec1f2b3eeeba663b65cdb1f22da0c"
+        url "https://github.com/lamtuanvu/pacer/releases/download/v0.22.0/pacer-core-darwin-x64"
+        sha256 "b77b3bfc66ab666182d717d4d8961d1823b01b5bd804c9442a9aba8d04b555b9"
       end
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lamtuanvu/pacer/releases/download/v0.21.5/pacer-linux-arm64"
-      sha256 "4c88233a055860707a915f025a54b499ebf440369197756ed2c6392b59175e29"
+      url "https://github.com/lamtuanvu/pacer/releases/download/v0.22.0/pacer-linux-arm64"
+      sha256 "edd4c3204603249c585af32e892cb453669e371a2c6b3368d50eb3dd6eee3add"
       resource "pacer-core" do
-        url "https://github.com/lamtuanvu/pacer/releases/download/v0.21.5/pacer-core-linux-arm64"
-        sha256 "f48bd804680bc286a925679d066b7f4ec9c48b4f56d9364ec7f07edac309c61d"
+        url "https://github.com/lamtuanvu/pacer/releases/download/v0.22.0/pacer-core-linux-arm64"
+        sha256 "56504a123622f430a8ab789566aefda65b5d42350aa2061ec6292cd1c1198f53"
       end
     end
 
     on_intel do
-      url "https://github.com/lamtuanvu/pacer/releases/download/v0.21.5/pacer-linux-x64"
-      sha256 "6afb8136a6722e2948c53dcd1442e067e019733de0e674983dcc441906779a4d"
+      url "https://github.com/lamtuanvu/pacer/releases/download/v0.22.0/pacer-linux-x64"
+      sha256 "5b42e56bdde1921d38e2144e502eabc48d925f69b2513cd12ac3e536847a2b7f"
       resource "pacer-core" do
-        url "https://github.com/lamtuanvu/pacer/releases/download/v0.21.5/pacer-core-linux-x64"
-        sha256 "c4c6b2d0c119fa9ddc51bc6977565be9ee96d5664a3dc222fa2388120a4fc0ba"
+        url "https://github.com/lamtuanvu/pacer/releases/download/v0.22.0/pacer-core-linux-x64"
+        sha256 "0594a5819801d84d1014f6eba126fd713383e866357921188ded4eeeedc25b6c"
       end
     end
   end
