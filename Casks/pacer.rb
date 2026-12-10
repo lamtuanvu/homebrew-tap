@@ -1,13 +1,13 @@
 cask "pacer" do
-  version "0.24.0"
+  version "0.25.0"
 
   on_arm do
-    sha256 "c486da42425da5e61e9666792b44440b64e48dfe11da5570232c065b04a40034"
+    sha256 "4555d0d8741ac17f2bd822ef71ecb2e22f083bc37109aa897743954978ca7d4a"
 
     url "https://github.com/lamtuanvu/pacer/releases/download/v#{version}/desktop-pacer-#{version}-darwin-aarch64.dmg"
   end
   on_intel do
-    sha256 "e70d40095fc249f06907984f2dd94f4bc7e40504cbf5785e6b4aa312f96a72c7"
+    sha256 "97ff13f36bbc7c2381b94d28a25ee29660ac23b8d77ccf5043f945ecf0c96357"
 
     url "https://github.com/lamtuanvu/pacer/releases/download/v#{version}/desktop-pacer-#{version}-darwin-x86_64.dmg"
   end
